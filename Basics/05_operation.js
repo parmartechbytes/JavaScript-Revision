@@ -3,11 +3,11 @@
 // ==========================================
 
 // Number (Integers & Floats)
-let integerNum = 452;
+let integerNum = 45;
 let floatNum = 33.14;
 
 // BigInt (Arbitrary precision integers)
-let bigIntNum = 9007199254740991n;
+let bigIntNum = 9007199254740992n;
 
 // String (Text)
 let singleQuoteStr = 'Hello'; 
