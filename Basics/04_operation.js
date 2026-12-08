@@ -1,6 +1,6 @@
 // *********************** Operations ***********************
 
-let value = 35
+let value = 40
 let negValue = -value
 // console.log(negValue);
 
