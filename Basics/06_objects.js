@@ -7,7 +7,7 @@
 
 // 1. Object literal: the most common way to create an object.
 const user = {
-	name: "Asha",
+	name: "Ayush",
 	age: 37,
 	isStudent: true,
 	greet() {
