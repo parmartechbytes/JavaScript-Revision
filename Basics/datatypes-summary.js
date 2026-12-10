@@ -3,7 +3,7 @@
 // 7 types: String, Number, Boolean, null, undefined, Symbol, BigInt
 
 const score = 1000;
-const scoreValue = 100.333;
+const scoreValue = 100.33;
 
 const isLoggedIn = false;
 const outsideTemp = null;
@@ -14,7 +14,7 @@ const anotherId = Symbol('12');
 
 console.log(id === anotherId); // false (each Symbol is guaranteed unique)
 
-const bigNumber = 3456543576654356754n;
+const bigNumber = 345654357665435674n;
 
 // Reference (Non-primitive)
 
