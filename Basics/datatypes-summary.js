@@ -23,7 +23,7 @@ const bigNumber = 3456543576654355674n;
 const heros = ["shaktiman", "naagraj", "doga"];
 
 let myObj = {
-  name: "hitesh",
+  name: "Ayush",
   age: 32,
 };
 
