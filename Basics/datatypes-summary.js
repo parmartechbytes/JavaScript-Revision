@@ -28,7 +28,7 @@ let myObj = {
 };
 
 const myFunction = function () {
-  console.log("Hello world!");
+  console.log("My World!");
 };
 
 console.log(typeof anotherId); // "symbol"
