@@ -14,7 +14,7 @@ const anotherId = Symbol('12');
 
 console.log(id === anotherId); // false (each Symbol is guaranteed unique)
 
-const bigNumber = 345654357665435674n;
+const bigNumber = 3456543576654355674n;
 
 // Reference (Non-primitive)
 
