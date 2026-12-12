@@ -8,7 +8,7 @@
 // 1. Object literal: the most common way to create an object.
 const user = {
 	name: "Ayush",
-	age: 37,
+	age: 27,
 	isStudent: true,
 	greet() {
 		return `Hello, ${this.name}`;
@@ -28,7 +28,7 @@ function Person(name, age) {
 Person.prototype.introduce = function () {
 	return `${this.name} is ${this.age} years old`;
 };
-const person = new Person("Ravi", 25);
+const person = new Person("Ravi", 26);
 
 // 4. Class instance: modern syntax for constructor-based objects.
 class Car {
