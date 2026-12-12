@@ -2,7 +2,7 @@
 
 // 7 types: String, Number, Boolean, null, undefined, Symbol, BigInt
 
-const score = 280;
+const score = 290;
 const scoreValue = 220.33;
 
 const isLoggedIn = false;
@@ -14,7 +14,7 @@ const anotherId = Symbol('12');
 
 console.log(id === anotherId); // false (each Symbol is guaranteed unique)
 
-const bigNumber = 3456543576654355674n;
+const bigNumber = 345654357665435674n;
 
 // Reference (Non-primitive)
 
