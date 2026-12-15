@@ -10,7 +10,7 @@ let negValue = -value
 // console.log(4*4);
 // console.log(4**4);
 // console.log(4/2); 
-// console.log(2%3); 
+// console.log(4%3); 
 
 let str1 = "Hello"
 let str2 = " Ayush Singh"
