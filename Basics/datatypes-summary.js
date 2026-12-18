@@ -2,7 +2,7 @@
 
 // 7 types: String, Number, Boolean, null, undefined, Symbol, BigInt
 
-const score = 300;
+const score = 350;
 const scoreValue = 250.33;
 
 const isLoggedIn = false;
