@@ -9,7 +9,7 @@ console.log("Ayush")
  
 
 let name = "Ayush Singh"  
-let age = 25
+let age = 26
 let isLoggedIn = false
 let state;
  
