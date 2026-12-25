@@ -39,7 +39,7 @@ let person = {
 // ==========================================
 
 let a = 100;
-let b = 23;
+let b = 25;
 
 let sum = a + b;             // Addition: 13
 let difference = a - b;      // Subtraction: 7
