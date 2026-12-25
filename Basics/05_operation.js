@@ -38,7 +38,7 @@ let person = {
 // 2. ARITHMETIC OPERATORS
 // ==========================================
 
-let a = 101;
+let a = 100;
 let b = 23;
 
 let sum = a + b;             // Addition: 13
