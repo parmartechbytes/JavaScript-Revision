@@ -6,7 +6,7 @@ console.log(typeof score);
 
 let convertedScore = Number(score);
 
-let convertedScore1 = Number(score10);
+let convertedScore1 = Number(score15);
  
 console.log(typeof convertedScore); 
 console.log(convertedScore);  
