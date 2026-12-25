@@ -30,7 +30,7 @@ let uniqueId = Symbol("id");
 // Object (Key-value pairs, non-primitive)
 let person = {
   name: "Alex",
-  age: 35
+  age: 26
 };
 
 
