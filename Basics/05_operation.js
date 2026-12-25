@@ -7,7 +7,7 @@ let integerNum = 45;
 let floatNum = 35.15;
 
 // BigInt (Arbitrary precision integers)
-let bigIntNum = 9007199254740992n;
+let bigIntNum = 9007199254740995n;
 
 // String (Text)
 let singleQuoteStr = 'Hello'; 
