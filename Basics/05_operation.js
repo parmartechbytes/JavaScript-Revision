@@ -4,7 +4,7 @@
 
 // Number (Integers & Floats)
 let integerNum = 45;
-let floatNum = 35.22;
+let floatNum = 35.23;
 
 // BigInt (Arbitrary precision integers)
 let bigIntNum = 9007199254740995n;
