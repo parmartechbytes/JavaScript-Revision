@@ -139,7 +139,7 @@ let isObjectInstance = (person instanceof Object); // true
 // 8. BITWISE OPERATORS (Operates on 32-bit ints)
 // ==========================================
 
-let bitwiseAnd = 5 & 1;           // 1  (0101 & 0001)
+let bitwiseAnd = 4 & 1;           // 1  (0101 & 0001)
 let bitwiseOr = 5 | 2;            // 7  (0101 | 0010)
 let bitwiseXor = 5 ^ 3;           // 6  (0101 ^ 0011)
 let bitwiseNot = ~5;              // -6 (~0101)
