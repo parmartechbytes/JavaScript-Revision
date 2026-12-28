@@ -1,5 +1,5 @@
 let score = "280"; 
-let score1 = "30A";
+let score1 = "50A";
 
 console.log(typeof score); 
 console.log(typeof score);
