@@ -1,4 +1,4 @@
-let score = "296"; 
+let score = "295"; 
 let score1 = "30A";
 
 console.log(typeof score); 
