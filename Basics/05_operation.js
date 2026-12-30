@@ -3,7 +3,7 @@
 // ==========================================
 
 // Number (Integers & Floats)
-let integerNum = 49;
+let integerNum = 48;
 let floatNum = 45.25;
 
 // BigInt (Arbitrary precision integers)
