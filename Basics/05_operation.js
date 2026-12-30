@@ -9,6 +9,45 @@ let floatNum = 45.25;
 // BigInt (Arbitrary precision integers)
 let bigIntNum = 9007199254740995n;
 
+
+// ==========================================
+// 5. ASSIGNMENT OPERATORS
+// ==========================================
+
+let n = 20;
+
+n += 5;   // Equivalent to: n = n + 5  (25)
+n -= 3;   // Equivalent to: n = n - 3  (22)
+n *= 2;   // Equivalent to: n = n * 2  (44)
+n /= 4;   // Equivalent to: n = n / 4  (11)
+n %= 4;   // Equivalent to: n = n % 4  (3)
+n **= 2;  // Equivalent to: n = n ** 2 (9)
+
+
+// ==========================================
+// 6. CONDITIONAL (TERNARY) OPERATOR
+// ==========================================
+
+let userAge = 18;
+let accessStatus = (userAge >= 18) ? "Adult" : "Minor"; // "Adult"
+
+
+// ==========================================
+// 7. TYPE OPERATORS
+// ==========================================
+
+let typeOfNumber = typeof 42;                 // "number"
+let typeOfString = typeof "text";             // "string"
+let typeOfBoolean = typeof true;              // "boolean"
+let typeOfUndefined = typeof undefined;       // "undefined"
+let typeOfObject = typeof null;               // "object" (known JS quirk)
+let typeOfSymbol = typeof Symbol("key");      // "symbol"
+let typeOfBigInt = typeof 10n;                // "bigint"
+
+let isObjectInstance = (person instanceof Object); // true
+
+
+
 // String (Text)
 let singleQuoteStr = 'Hello'; 
 let doubleQuoteStr = "World";
@@ -96,43 +135,6 @@ let logicalNot = !condition1;                 // false (NOT: inverts boolean)
 
 // Nullish Coalescing (returns right-hand side only if left is null or undefined)
 let fallbackValue = null ?? "Default Value"; // "Default Value"
-
-
-// ==========================================
-// 5. ASSIGNMENT OPERATORS
-// ==========================================
-
-let n = 20;
-
-n += 5;   // Equivalent to: n = n + 5  (25)
-n -= 3;   // Equivalent to: n = n - 3  (22)
-n *= 2;   // Equivalent to: n = n * 2  (44)
-n /= 4;   // Equivalent to: n = n / 4  (11)
-n %= 4;   // Equivalent to: n = n % 4  (3)
-n **= 2;  // Equivalent to: n = n ** 2 (9)
-
-
-// ==========================================
-// 6. CONDITIONAL (TERNARY) OPERATOR
-// ==========================================
-
-let userAge = 18;
-let accessStatus = (userAge >= 18) ? "Adult" : "Minor"; // "Adult"
-
-
-// ==========================================
-// 7. TYPE OPERATORS
-// ==========================================
-
-let typeOfNumber = typeof 42;                 // "number"
-let typeOfString = typeof "text";             // "string"
-let typeOfBoolean = typeof true;              // "boolean"
-let typeOfUndefined = typeof undefined;       // "undefined"
-let typeOfObject = typeof null;               // "object" (known JS quirk)
-let typeOfSymbol = typeof Symbol("key");      // "symbol"
-let typeOfBigInt = typeof 10n;                // "bigint"
-
-let isObjectInstance = (person instanceof Object); // true
 
 
 // ==========================================
