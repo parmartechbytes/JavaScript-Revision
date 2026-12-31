@@ -5,7 +5,7 @@ let value = 36
 let negValue = -value
 // console.log(negValue);
 
- console.log(4+6);
+ console.log(4+5);
  console.log(4-4);
  console.log(4*4);
  console.log(4**4);
