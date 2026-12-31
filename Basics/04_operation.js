@@ -8,7 +8,7 @@ let negValue = -value
  console.log(4+4);
  console.log(4-4);
  console.log(4*4);
- console.log(4**4);
+ console.log(4**6);
  console.log(4/2); 
  console.log(4%3); 
 
