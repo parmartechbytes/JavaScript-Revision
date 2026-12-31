@@ -1,6 +1,6 @@
 // *********************** Operations ***********************
 
-let value = 35
+let value = 36
 
 let negValue = -value
 // console.log(negValue);
@@ -10,7 +10,7 @@ let negValue = -value
  console.log(4*4);
  console.log(4**4);
  console.log(4/2); 
- console.log(4%2); 
+ console.log(4%3); 
 
 let str1 = "Hello World"
 let str2 = " Ayush Singh"
