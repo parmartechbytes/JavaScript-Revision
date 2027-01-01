@@ -20,7 +20,7 @@ n += 5;   // Equivalent to: n = n + 5  (25)
 n -= 3;   // Equivalent to: n = n - 3  (22)
 n *= 2;   // Equivalent to: n = n * 2  (44)
 n /= 4;   // Equivalent to: n = n / 4  (11)
-n %= 7;   // Equivalent to: n = n % 4  (3)
+n %=  6;   // Equivalent to: n = n % 4  (3)
 n **= 2;  // Equivalent to: n = n ** 2 (9)
 
 
