@@ -17,7 +17,7 @@ let bigIntNum = 9007199254740995n;
 let n = 20;
 
 n += 5;   // Equivalent to: n = n + 5  (25)
-n -= 9;   // Equivalent to: n = n - 3  (22)
+n -= 8;   // Equivalent to: n = n - 3  (22)
 n *= 2;   // Equivalent to: n = n * 2  (44)
 n /= 4;   // Equivalent to: n = n / 4  (11)
 n %= 4;   // Equivalent to: n = n % 4  (3)
