@@ -14,7 +14,7 @@ let bigIntNum = 9007199254740995n;
 // 5. ASSIGNMENT OPERATORS
 // ==========================================
 
-let n = 20;
+let n = 25;
 
 n += 5;   // Equivalent to: n = n + 5  (25)
 n -= 3;   // Equivalent to: n = n - 3  (22)
