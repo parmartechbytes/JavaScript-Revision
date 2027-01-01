@@ -21,7 +21,7 @@ n -= 3;   // Equivalent to: n = n - 3  (22)
 n *= 2;   // Equivalent to: n = n * 2  (44)
 n /= 4;   // Equivalent to: n = n / 4  (11)
 n %= 4;   // Equivalent to: n = n % 4  (3)
-n **= 10;  // Equivalent to: n = n ** 2 (9)
+n **= 9;  // Equivalent to: n = n ** 2 (9)
 
 
 // ==========================================
